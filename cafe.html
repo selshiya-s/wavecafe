@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Wave Cafe Background</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video id="video" autoplay loop muted>
+    <source src="bgvedio.mp4" type="video/mp4" />
+  </video>
+
+  <div class="container">
+    
+    <div class="left">
+      <div class="logo">
+        <i class="fas fa-mug-hot fa-2x"></i>
+        <h1>Wave Cafe</h1>
+      </div>
+      <div class="button">
+        <button class="menu-item"  onclick="showSection('drinkSection')"><i class="fas fa-coffee"></i> Drink Menu</button>
+        <button class="menu-item" onclick="showSection('aboutSection')"><i class="fas fa-users"></i> About Us</button>
+        <button class="menu-item" onclick="showSection('specialSection')"><i class="fas fa-star"></i> Special Items</button>
+        <button class="menu-item" onclick="showSection('contactSection')"><i class="fas fa-comments"></i> Contact</button>
+      </div>
+      <div class="copyright">
+        <p>Copyright 2025 Wave Cafe | Design: Selshiya</p>
+      </div>
+    </div>
+
+    <div class="right">
+      <!-- Drink Section -->
+      <div id="drinkSection" class="section">
+        <div class="right-button">
+          <button class="menu" onclick="showSubSection('iced')">Iced Coffee</button>
+          <button class="menu" onclick="showSubSection('hot')">Hot Coffee</button>
+          <button class="menu" onclick="showSubSection('fruitjuice')">Fruit Juice</button>
+        </div>
+      
+        <!-- Iced Coffee Section -->
+        <div id="iced" class="drink-list">
+          <div class="iced">
+            <img src="images/iced-capuccino.jpg" alt="Iced Cappuccino">
+            <div class="description">
+              <h1>Iced Cappuccino</h1>
+              <span class="price">$8.50</span>
+              <p>An iced cappuccino is a refreshing cold espresso drink made with chilled milk and milk foam. It's a perfect blend of bold coffee flavor and creamy texture, ideal for hot days.</p>
+            </div>
+          </div>
+          <div class="iced">
+            <img src="images/iced-Americano.jpg" alt="Iced Americano">
+            <div class="description">
+              <h1>Iced Americano</h1>
+              <span class="price">$9.50</span>
+              <p>Iced Americano is made by adding cold water and ice to espresso shots. It’s strong, bold, and smooth — a great low-calorie option for cold coffee lovers.</p>
+            </div>
+          </div>
+          <div class="iced">
+            <img src="images/iced-espresso.jpg" alt="Iced Espresso">
+            <div class="description">
+              <h1>Iced Espresso</h1>
+              <span class="price">$10.50</span>
+              <p>Rich and intense, iced espresso delivers pure coffee flavor chilled and crisp. Often enjoyed straight or with milk, it's a quick, energizing choice.</p>
+            </div>
+          </div>
+          <div class="iced">
+            <img src="images/iced-latte.jpg" alt="Iced Latte">
+            <div class="description">
+              <h1>Iced Latte</h1>
+              <span class="price">$7.50</span>
+              <p>An iced latte combines espresso with cold milk and ice for a light and creamy drink. It’s less intense than an espresso but still wonderfully flavorful.</p>
+            </div>
+          </div>
+        </div>
+      
+        <!-- Hot Coffee Section -->
+        <div id="hot" class="drink-list" style="display: none;">
+          <div class="hot">
+            <img src="images/hot-capuccino.jpg" alt="Hot Cappuccino">
+            <div class="description">
+              <h1>Hot Cappuccino</h1>
+              <span class="price">$8.50</span>
+              <p>Hot cappuccino is a classic espresso drink with steamed milk and frothy milk foam. It's smooth, bold, and balanced with creamy texture.</p>
+            </div>
+          </div>
+          <div class="hot">
+            <img src="images/hot-Americano.jpg" alt="Hot Americano">
+            <div class="description">
+              <h1>Hot Americano</h1>
+              <span class="price">$9.50</span>
+              <p>Hot Americano is made by diluting espresso with hot water. This drink has a strong flavor like black coffee but smoother and less acidic.</p>
+            </div>
+          </div>
+          <div class="hot">
+            <img src="images/hot-espresso.webp" alt="Hot Espresso">
+            <div class="description">
+              <h1>Hot Espresso</h1>
+              <span class="price">$10.50</span>
+              <p>Espresso is the foundation of most coffee drinks. Served in small concentrated shots, it’s strong, rich, and packed with robust flavor.</p>
+            </div>
+          </div>
+          <div class="hot">
+            <img src="images/hot-latte.jpg" alt="Hot Latte">
+            <div class="description">
+              <h1>Hot Latte</h1>
+              <span class="price">$7.50</span>
+              <p>A hot latte blends espresso with steamed milk and light foam. It's comforting and creamy, perfect for a cozy, warming coffee moment.</p>
+            </div>
+          </div>
+        </div>
+      
+        <!-- Fruit Juice Section -->
+        <div id="fruitjuice" class="drink-list" style="display: none;">
+          <div class="fruitjuice">
+            <img src="images/blueberry-juice.avif" alt="Blueberry Juice">
+            <div class="description">
+              <h1>Blueberry Juice</h1>
+              <span class="price">$8.50</span>
+              <p>Blueberry juice is packed with antioxidants and vibrant fruity flavor. Slightly tangy and naturally sweet, it's both refreshing and nutritious.</p>
+            </div>
+          </div>
+          <div class="fruitjuice">
+            <img src="images/orange-juice.jpg" alt="Orange Juice">
+            <div class="description">
+              <h1>Orange Juice</h1>
+              <span class="price">$9.50</span>
+              <p>Made from freshly squeezed oranges, this juice is rich in vitamin C and bright citrus flavor. It’s the perfect start to any morning.</p>
+            </div>
+          </div>
+          <div class="fruitjuice">
+            <img src="images/cucumber-juice.jpg" alt="Cucumber Juice">
+            <div class="description">
+              <h1>Cucumber Juice</h1>
+              <span class="price">$10.50</span>
+              <p>Cool and hydrating, cucumber juice is light and crisp. Great for detoxifying and hydrating the body with a mild, clean taste.</p>
+            </div>
+          </div>
+          <div class="fruitjuice">
+            <img src="images/strawberry-juice.jpg" alt="Strawberry Juice">
+            <div class="desc">
+              <h1>Strawberry Juice</h1>
+              <span class="price">$7.50</span>
+              <p>Strawberry juice delivers juicy sweetness with a touch of tartness. It’s a delicious treat rich in vitamin C and antioxidants.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- About Section -->
+      <div id="aboutSection" class="section" style="display: none;">
+        <div class="about">
+          <img src="images/customer.jpg" alt="">
+          <div class="desc">
+            <h1>About Wave Cafe</h1>
+            <p>Wave Cafe is a cozy, welcoming space where taste and comfort come together.
+              We serve handcrafted beverages, fresh bites, and a relaxing ambiance for all.
+              Whether you’re here for a quick sip or a long chat, we make every moment special.
+              
+              </p>
+          </div>
+        </div>
+        <div class="about reverse">
+          <img src="images/cafe.jpg" alt="">
+          <div class="desc">
+            <h1>How We Began</h1>
+            <p>Our journey began with a simple dream—to create a café that feels like home.
+              Started by a small team of passionate coffee lovers, we opened our doors in [Year or City, optional].
+              From just a few drinks and friendly faces, we grew into the vibrant place you love today. </p>
+          </div>
+        </div>
+      </div>
+      <div id="specialSection" class="section" style="display: none;">
+        <div class="special">
+          <div class="first">
+            <div class="one">
+              <img src="images/eclairs.jpg" alt="">
+              <div class="desc">
+                <h1>Eclairs</h1>
+                <p>French pastry filled with cream and topped with chocolate icing.</p>
+              </div>
+            </div>
+            <div class="two">
+              <img src="images/pie.jpg" alt="">
+              <div class="desc">
+                <h1>Pie</h1>
+                <p>Classic fruit-filled pie with flaky crust. A perfect dessert.</p>
+              </div>
+            </div>
+          </div>
+          <div class="second">
+            <div class="three">
+              <img src="images/macroons.jpg" alt="">
+              <div class="desc">
+                <h1>Macarons</h1>
+                <p>Colorful almond-based cookies with delicious fillings.</p>
+              </div>
+            </div>
+            <div class="four">
+              <img src="images/french pastry.jpg" alt="">
+              <div class="desc">
+                <h1>French Pastry</h1>
+                <p>Soft, buttery, and rich in flavor — the best of France.</p>
+              </div>
+            </div>
+            <div class="third">
+              <div class="five">
+                <img src="images/vanila cake.jpg" alt="">
+                <div class="desc">
+                  <h1>Vanilla Cake</h1>
+                  <p>Fluffy vanilla cake with classic cream topping.</p>
+                </div>
+              </div>
+              <div class="six">
+                <img src="images/tartes.jpg" alt="">
+                <div class="desc">
+                  <h1>Tartes</h1>
+                  <p>Fruit-filled French tartes, perfect for sweet cravings.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+         
+        </div>
+      </div>
+      <div id="contactSection" class="section" style="display: none;">
+        <div class="contact">
+          <div class="cont">
+            <h1>Contact Us</h1>
+            <p>Have a question, suggestion, or just want to say hello? We’d love to hear from you!
+              Reach out to us via phone, email, or drop by the café — your perfect cup is waiting.
+              Our team is always here to make your Wave Cafe experience smoother and sweeter.</p>
+          </div>
+          <div class="cont2">
+            <input type="text" placeholder="Name" class="name" required>
+            <input type="email" placeholder="Email" class="email" required>
+            <input type="text" placeholder="Message">
+            <button type="submit">Submit</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div> 
+
+  <script>
+    function showSection(sectionId) {
+      const sections = document.querySelectorAll('.section');
+      sections.forEach(sec => sec.style.display = 'none');
+      const target = document.getElementById(sectionId);
+      if (target) {
+        target.style.display = 'block';
+      }
+    }
+  
+    function showSubSection(sectionId) {
+  const lists = document.querySelectorAll('.drink-list');
+  lists.forEach(list => list.style.display = 'none');
+
+  const activeList = document.getElementById(sectionId);
+  if (activeList) {
+    activeList.style.display = 'block';
+  }
+}
+
+window.onload = () => {
+  showSection('drinkSection');
+  showSubSection('iced');
+};
+
+
+  </script>
+  
+
+</body>
+</html>
